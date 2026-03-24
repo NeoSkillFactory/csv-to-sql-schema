@@ -1,0 +1,19 @@
+{
+  "inference_rules": {
+    "BOOLEAN": { "patterns": ["^(true|false|yes|no|0|1)$"], "case_insensitive": true },
+    "INTEGER": { "patterns": ["^-?\\d+$"], "max_digits": 18 },
+    "FLOAT": { "patterns": ["^-?\\d+\\.\\d+$"] },
+    "DATE": { "patterns": ["^\\d{4}-\\d{2}-\\d{2}$", "^\\d{2}/\\d{2}/\\d{4}$"] },
+    "TIMESTAMP": { "patterns": ["^\\d{4}-\\d{2}-\\d{2}[T ]\\d{2}:\\d{2}"] },
+    "VARCHAR": { "fallback": true }
+  },
+  "dialect_types": {
+    "pg":     { "BOOLEAN": "BOOLEAN", "INTEGER": "INTEGER", "FLOAT": "DOUBLE PRECISION", "DATE": "DATE", "TIMESTAMP": "TIMESTAMP", "VARCHAR": "VARCHAR({len})", "TEXT": "TEXT" },
+    "mysql":  { "BOOLEAN": "TINYINT(1)", "INTEGER": "INT", "FLOAT": "DOUBLE", "DATE": "DATE", "TIMESTAMP": "DATETIME", "VARCHAR": "VARCHAR({len})", "TEXT": "TEXT" },
+    "sqlite": { "BOOLEAN": "INTEGER", "INTEGER": "INTEGER", "FLOAT": "REAL", "DATE": "TEXT", "TIMESTAMP": "TEXT", "VARCHAR": "TEXT", "TEXT": "TEXT" }
+  },
+  "varchar_length_rounding": 50,
+  "varchar_min_length": 50,
+  "varchar_max_length": 4000,
+  "text_threshold": 500
+}

@@ -1,0 +1,6 @@
+id,count,price,active,created,note
+1,10,1.5,true,2024-01-01,hello
+2,20,2.5,false,2024-02-01,world
+3,,3.5,yes,2024-03-01,
+4,40,4.5,no,2024-04-01,test
+5,50,,true,,data

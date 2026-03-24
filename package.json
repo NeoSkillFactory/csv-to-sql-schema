@@ -1,0 +1,24 @@
+{
+  "name": "csv-to-sql-schema",
+  "version": "1.0.0",
+  "description": "Analyzes CSV files, infers column types and foreign key relationships, and generates normalized SQL schemas with CREATE TABLE, indexes, and INSERT statements.",
+  "main": "scripts/main.py",
+  "scripts": {
+    "start": "python3 scripts/main.py",
+    "test": "python3 -m pytest tests/ -v"
+  },
+  "keywords": [
+    "csv",
+    "sql",
+    "schema",
+    "database",
+    "foreign-key",
+    "type-inference",
+    "normalization",
+    "postgresql",
+    "mysql",
+    "sqlite"
+  ],
+  "author": "NeoSkillFactory",
+  "license": "MIT"
+}

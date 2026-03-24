@@ -1,0 +1,6 @@
+id,name,price,category,is_active
+1,Widget A,19.99,Electronics,true
+2,Widget B,29.99,Electronics,true
+3,Gadget X,49.99,Gadgets,true
+4,Premium Tool,99.99,Tools,false
+5,Basic Item,9.99,General,true

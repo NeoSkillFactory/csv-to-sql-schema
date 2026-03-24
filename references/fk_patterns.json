@@ -1,0 +1,10 @@
+{
+  "patterns": [
+    { "regex": "^(.+)_id$",  "parent_table_rule": "{match}s", "parent_column": "id" },
+    { "regex": "^(.+)_ref$", "parent_table_rule": "{match}s", "parent_column": "id" },
+    { "regex": "^(.+)_fk$",  "parent_table_rule": "{match}s", "parent_column": "id" },
+    { "regex": "^fk_(.+)$",  "parent_table_rule": "{match}s", "parent_column": "id" }
+  ],
+  "value_overlap_threshold": 0.8,
+  "ignore_columns": ["id", "pk", "uid", "uuid", "created_at", "updated_at"]
+}
